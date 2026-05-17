@@ -1,0 +1,6 @@
+{
+  "name": "Zen Sudoku",
+  "description": "A minimalist, modern Sudoku game with real-time validation, crosshair highlighting, and polished animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
